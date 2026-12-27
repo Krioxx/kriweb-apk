@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KRIWEB IDE ⚡</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/dracula.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/hint/show-hint.min.css" />
+  <link rel="stylesheet" href="style.css?v=7" />
+  </head>
+<body>
+  <header class="topbar">
+    <div class="left-controls">
+      <div class="mac-dots">
+        <span class="mac-dot m-red"></span>
+        <span class="mac-dot m-yel"></span>
+        <span class="mac-dot m-grn"></span>
+      </div>
+      <span class="aura-brand">KRIWEB</span>
+    </div>
+    <div class="breadcrumb">projects / kriweb / <b id="crumb-file">index.html</b></div>
+    <div class="right-controls">
+      <button id="modeBtn" class="chip-btn">Web 🌐</button>
+      <button id="aiToggle" class="chip-btn ai-chip">✦ KRIOXX AI</button>
+      <button id="runBtn" class="chip-btn run-chip">▶ Run</button>
+    </div>
+  </header>
+
+  <main class="ide-grid">
+    <aside class="explorer">
+      <div class="exp-title">EXPLORER: KRIWEB</div>
+      <div class="exp-list" id="tabs">
+        <button class="tab active" data-file="index.html"><span class="dot orange"></span>index.html</button>
+        <button class="tab" data-file="style.css"><span class="dot blue"></span>style.css</button>
+        <button class="tab" data-file="script.js"><span class="dot yellow"></span>script.js</button>
+        <button class="tab" data-file="App.jsx"><span class="dot cyan"></span>App.jsx</button>
+      </div>
+    </aside>
+
+    <section class="editor-pane">
+      <div class="pane-head"><span id="ed-tab-name">index.html</span></div>
+      <div id="editor-container"></div>
+    </section>
+
+    <section class="preview-pane" id="preview-container">
+      <div class="pane-head"><span>Live Preview :8080</span></div>
+      <iframe id="preview" sandbox="allow-scripts allow-modals"></iframe>
+    </section>
+
+    <aside id="ai-panel" class="hidden">
+      <div class="jarvis-hud">
+        <div class="jarvis-orb" id="jarvis-orb">
+          <div class="ring r1"></div>
+          <div class="ring r2"></div>
+          <div class="core"><span>KRIOXX</span></div>
+        </div>
+        <div class="hud-meta">
+          <div class="hud-title">KRIOXX AI</div>
+          <div id="ai-model-badge" class="hud-status">AUTO-DETECT...</div>
+        </div>
+        <button id="aiClose" class="hud-close">✕</button>
+      </div>
+      <div id="ai-chat"></div>
+      <div class="ai-input-box">
+        <input id="ai-input" type="text" placeholder="Command KRIOXX..." />
+        <button id="ai-send" class="chip-btn ai-chip">➤</button>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="aura-status">
+    <span id="st-pos">Ln 1, Col 1</span>
+    <span>KRIWEB • UTF-8 • Spaces: 2</span>
+    <span class="st-ai">✦ KRIOXX Active</span>
+  </footer>
+
+  <script src="libs/babel.js"></script>
+<script src="libs/monaco/vs/loader.js"></script>
+<script src="libs/monaco/emmet-monaco.min.js"></script>
+<script src="editor.js?v=8"></script>
+<script src="preview.js?v=8"></script>
+<script src="ai.js?v=8"></script>
+<script src="color-picker.js"></script>
+<script src="shortcuts.js"></script>
+<script src="autoclose.js"></script>
+<script src="files.js"></script>
+<script src="ui-layout.js"></script>
+<script src="ui-polish.js"></script>
+<script src="settings.js"></script>
+<script src="save.js"></script>
+  <script src="save-modal.js"></script>
+</body>
+</html>

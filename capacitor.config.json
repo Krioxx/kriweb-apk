@@ -1,0 +1,8 @@
+{
+  "appId": "com.krioxx.kriweb",
+  "appName": "KRIWEB",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
